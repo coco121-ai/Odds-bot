@@ -5383,7 +5383,7 @@
    "start": "2026-10-26T18:45:00.000Z",
    "status": "open",
    "suggested": 5.0,
-   "tries": 2
+   "tries": 3
   },
   "id1000023875243922|1010|1011": {
    "book": "stoiximan",
@@ -5778,7 +5778,7 @@
    "start": "2026-10-26T22:30:00.000Z",
    "status": "open",
    "suggested": 4.0,
-   "tries": 1
+   "tries": 2
   },
   "id1000032566887120|1010|1010": {
    "book": "stoiximan",
@@ -6103,12 +6103,13 @@
    "price": 1.53,
    "replied": false,
    "sent_at": "2026-10-26T14:17:17Z",
+   "settled_at": "2026-12-02T22:00:52Z",
    "stake": 0.0,
    "stars": 2,
    "start": "2026-10-26T18:15:00.000Z",
-   "status": "open",
+   "status": "unknown",
    "suggested": 5.0,
-   "tries": 3
+   "tries": 4
   },
   "id1000046373835736|1010|1011": {
    "book": "stoiximan",
@@ -6436,7 +6437,7 @@
    "start": "2026-10-29T12:15:00.000Z",
    "status": "open",
    "suggested": 5.0,
-   "tries": 0
+   "tries": 1
   },
   "id1000066873835326|1010|1010": {
    "book": "stoiximan",
@@ -8652,9 +8653,9 @@
  "cands": {},
  "checked": {},
  "diag": {
-  "2026-11-30": {},
   "2026-12-01": {},
-  "2026-12-02": {}
+  "2026-12-02": {},
+  "2026-12-03": {}
  },
  "fixtures": [
   {
@@ -89680,7 +89681,7 @@
  ],
  "markets_fetched_at": "2026-11-25T22:40:30Z",
  "settle_used": {
-  "2026-12-02": 4
+  "2026-12-03": 4
  },
  "stats": {
   "B1": {
