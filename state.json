@@ -1168,6 +1168,7 @@
    "price": 1.62,
    "replied": false,
    "sent_at": "2026-11-03T19:07:08Z",
+   "settled_at": "2027-01-01T22:00:51Z",
    "spec": {
     "side": "1",
     "stat": "1x2"
@@ -1175,9 +1176,9 @@
    "stake": 0.0,
    "stars": 3,
    "start": "2026-11-03T20:00:00.000Z",
-   "status": "open",
+   "status": "unknown",
    "suggested": 5.0,
-   "tries": 3
+   "tries": 4
   },
   "id1000000774165996|10258|10258": {
    "book": "stoiximan",
@@ -1210,6 +1211,7 @@
    "price": 1.78,
    "replied": false,
    "sent_at": "2026-11-04T17:05:40Z",
+   "settled_at": "2027-01-01T22:00:51Z",
    "spec": {
     "line": 1.5,
     "side": "over",
@@ -1218,9 +1220,9 @@
    "stake": 0.0,
    "stars": 3,
    "start": "2026-11-04T17:45:00.000Z",
-   "status": "open",
+   "status": "unknown",
    "suggested": 5.0,
-   "tries": 3
+   "tries": 4
   },
   "id1000000774166006|10258|10258": {
    "book": "stoiximan",
@@ -1253,6 +1255,7 @@
    "price": 1.88,
    "replied": false,
    "sent_at": "2026-11-04T18:56:56Z",
+   "settled_at": "2027-01-01T22:00:51Z",
    "spec": {
     "line": 1.5,
     "side": "over",
@@ -1261,9 +1264,9 @@
    "stake": 0.0,
    "stars": 3,
    "start": "2026-11-04T20:00:00.000Z",
-   "status": "open",
+   "status": "unknown",
    "suggested": 5.0,
-   "tries": 3
+   "tries": 4
   },
   "id1000000774166010|10258|10259": {
    "book": "stoiximan",
@@ -1296,6 +1299,7 @@
    "price": 1.57,
    "replied": false,
    "sent_at": "2026-11-04T18:18:17Z",
+   "settled_at": "2027-01-01T22:00:51Z",
    "spec": {
     "line": 1.5,
     "side": "under",
@@ -1304,9 +1308,9 @@
    "stake": 0.0,
    "stars": 3,
    "start": "2026-11-04T20:00:00.000Z",
-   "status": "open",
+   "status": "unknown",
    "suggested": 5.0,
-   "tries": 3
+   "tries": 4
   },
   "id1000000872478608|1010|1010": {
    "book": "stoiximan",
@@ -6162,6 +6166,7 @@
    "price": 1.8,
    "replied": false,
    "sent_at": "2026-11-04T09:35:40Z",
+   "settled_at": "2027-01-01T22:00:51Z",
    "spec": {
     "line": 2.5,
     "side": "under",
@@ -6170,9 +6175,9 @@
    "stake": 0.0,
    "stars": 3,
    "start": "2026-11-04T10:00:00.000Z",
-   "status": "open",
+   "status": "unknown",
    "suggested": 5.0,
-   "tries": 3
+   "tries": 4
   },
   "id1000049172680226|101|101": {
    "book": "stoiximan",
@@ -7439,6 +7444,7 @@
    "price": 1.47,
    "replied": false,
    "sent_at": "2026-11-05T12:25:55Z",
+   "settled_at": "2027-01-01T22:00:51Z",
    "spec": {
     "side": "2",
     "stat": "1x2"
@@ -7446,9 +7452,9 @@
    "stake": 0.0,
    "stars": 3,
    "start": "2026-11-05T17:45:00.000Z",
-   "status": "open",
+   "status": "unknown",
    "suggested": 5.0,
-   "tries": 3
+   "tries": 4
   },
   "id1000067974173032|1010|1011": {
    "book": "stoiximan",
@@ -8674,9 +8680,9 @@
  "cands": {},
  "checked": {},
  "diag": {
-  "2026-12-30": {},
   "2026-12-31": {},
-  "2027-01-01": {}
+  "2027-01-01": {},
+  "2027-01-02": {}
  },
  "fixtures": [
   {
@@ -89455,7 +89461,7 @@
  ],
  "markets_fetched_at": "2027-01-01T00:01:00Z",
  "settle_used": {
-  "2027-01-01": 6
+  "2027-01-02": 6
  },
  "stats": {
   "B1": {
